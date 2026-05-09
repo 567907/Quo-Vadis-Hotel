@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Quo Vadis Abuja</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+    <div class="logo">
+        <h1>Quo Vadis</h1>
+        <p>Hotel & Suites</p>
+    </div>
+    <div class="hamburger" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+    <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#booking">Booking</a></li>
+        <li><a href="#rooms">Rooms</a></li>
+        <li><a href="#facilities">Facilities</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- Hero Section -->
+<section id="hero">
+    <div class="hero-content">
+        <p class="hero-tag">Welcome to Hotel Quo Vadis</p>
+        <h1>A Boutique Hotel Experience in the Heart of Abuja</h1>
+        <p class="hero-sub">Tucked away in the quiet elegance of Wuse 2, we offer comfort, warmth and world class hospitality.</p>
+        <div class="hero-buttons">
+            <a href="#booking" class="btn">Book Your Stay</a>
+            <a href="#rooms" class="btn-outline">Explore Rooms</a>
+        </div>
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="reveal">
+    <div class="about-container">
+        <div class="about-text">
+            <p class="section-tag">About Us</p>
+            <h2>Abuja's Finest Boutique Hotel</h2>
+            <p>Nestled in a quiet close off Monrovia Street in Wuse 2, Hotel Quo Vadis is a charming boutique hotel that offers an intimate and personalized experience unlike any other in Abuja.</p>
+            <p>With just 18 carefully appointed guest rooms, our philosophy is simple — every guest deserves exceptional service, spotless comfort, and a home away from home. From our restaurant to our two bars, every corner of Quo Vadis is designed to delight.</p>
+            <div class="about-stats">
+                <div class="stat">
+                    <h3>18</h3>
+                    <p>Guest Rooms</p>
+                </div>
+                <div class="stat">
+                    <h3 class="counter" data-target="352">0</h3>
+                    <p>Guest Reviews</p>
+                </div>
+                <div class="stat">
+                    <h3>4.2⭐</h3>
+                    <p>Rating</p>
+                </div>
+                <div class="stat">
+                    <h3>24/7</h3>
+                    <p>Front Desk</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Booking Section -->
+<section id="booking" class="reveal">
+    <div class="section-header">
+        <p class="section-tag light">Reservations</p>
+        <h2>Book Your Stay</h2>
+        <p>Reserve your room at Hotel Quo Vadis starting from ₦55,000 per night</p>
+    </div>
+    <div class="booking-container">
+        <div class="booking-form">
+            <div class="booking-field">
+                <label>Check In</label>
+                <input type="date" id="checkin">
+            </div>
+            <div class="booking-field">
+                <label>Check Out</label>
+                <input type="date" id="checkout">
+            </div>
+            <div class="booking-field">
+                <label>Guests</label>
+                <select id="guests">
+                    <option value="1">1 Guest</option>
+                    <option value="2">2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                </select>
+            </div>
+            <div class="booking-field">
+                <label>Room Type</label>
+                <select id="roomtype">
+                    <option value="single">Single Room — ₦55,000/night</option>
+                    <option value="deluxe">Deluxe Room — ₦75,000/night</option>
+                    <option value="junior">Junior Suite — ₦100,000/night</option>
+                    <option value="executive">Executive Suite — ₦150,000/night</option>
+                </select>
+            </div>
+            <button class="btn" onclick="calculateBooking()">Check Availability</button>
+        </div>
+        <div class="booking-result" id="bookingResult">
+            <h3>Your Booking Summary</h3>
+            <p>Select your dates and room type then click Check Availability to see your booking summary and total cost.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Rooms Section -->
+<section id="rooms" class="reveal">
+    <div class="section-header">
+        <p class="section-tag">Accommodation</p>
+        <h2>Our Rooms & Suites</h2>
+        <p>18 beautifully appointed rooms designed for comfort and elegance</p>
+    </div>
+    <div class="rooms-grid">
+        <div class="room-card">
+            <div class="room-img single-room"></div>
+            <div class="room-info">
+                <div class="room-price">₦55,000 / night</div>
+                <h3>Single Room</h3>
+                <p>Our cozy single room is perfect for solo travelers seeking comfort and convenience in Wuse 2.</p>
+                <ul>
+                    <li>✦ King Sized Bed</li>
+                    <li>✦ Air Conditioning</li>
+                    <li>✦ Free Wi-Fi</li>
+                    <li>✦ Flat Screen TV</li>
+                    <li>✦ Ensuite Bathroom</li>
+                </ul>
+                <a href="#booking" class="btn">Book Now</a>
+            </div>
+        </div>
+        <div class="room-card">
+            <div class="room-img deluxe-room"></div>
+            <div class="room-info">
+                <div class="room-price">₦75,000 / night</div>
+                <h3>Deluxe Room</h3>
+                <p>Spacious and elegantly furnished, our deluxe room is ideal for business and leisure travelers.</p>
+                <ul>
+                    <li>✦ King Sized Bed</li>
+                    <li>✦ Work Desk</li>
+                    <li>✦ Free Wi-Fi</li>
+                    <li>✦ Satellite TV</li>
+                    <li>✦ Mini Fridge</li>
+                </ul>
+                <a href="#booking" class="btn">Book Now</a>
+            </div>
+        </div>
+        <div class="room-card">
+            <div class="room-img junior-suite"></div>
+            <div class="room-info">
+                <div class="room-price">₦100,000 / night</div>
+                <h3>Junior Suite</h3>
+                <p>Our junior suite offers extra space and premium amenities for a truly comfortable stay in Abuja.</p>
+                <ul>
+                    <li>✦ King Sized Bed</li>
+                    <li>✦ Sitting Area</li>
+                    <li>✦ Free Wi-Fi</li>
+                    <li>✦ Satellite TV</li>
+                    <li>✦ Premium Toiletries</li>
+                </ul>
+                <a href="#booking" class="btn">Book Now</a>
+            </div>
+        </div>
+        <div class="room-card">
+            <div class="room-img executive-suite"></div>
+            <div class="room-info">
+                <div class="room-price">₦150,000 / night</div>
+                <h3>Executive Suite</h3>
+                <p>The pinnacle of luxury at Quo Vadis — our executive suite offers the ultimate boutique hotel experience.</p>
+                <ul>
+                    <li>✦ King Sized Bed</li>
+                    <li>✦ Living Room</li>
+                    <li>✦ Free Wi-Fi</li>
+                    <li>✦ Nespresso Machine</li>
+                    <li>✦ City View</li>
+                </ul>
+                <a href="#booking" class="btn">Book Now</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Facilities Section -->
+<section id="facilities" class="reveal">
+    <div class="section-header">
+        <p class="section-tag light">Amenities</p>
+        <h2>Hotel Facilities</h2>
+        <p>Everything you need for a perfect stay in Abuja</p>
+    </div>
+    <div class="facilities-grid">
+        <div class="facility-card">
+            <div class="facility-icon">🍽️</div>
+            <h3>Restaurant</h3>
+            <p>Our on-site restaurant serves continental and Nigerian cuisine daily for all guests.</p>
+        </div>
+        <div class="facility-card">
+            <div class="facility-icon">🍸</div>
+            <h3>2 Bars & Lounge</h3>
+            <p>Unwind at either of our two elegant bars and lounges with a wide selection of drinks.</p>
+        </div>
+        <div class="facility-card">
+            <div class="facility-icon">☕</div>
+            <h3>Coffee Shop</h3>
+            <p>Start your morning right at our cozy coffee shop and café with fresh brews daily.</p>
+        </div>
+        <div class="facility-card">
+            <div class="facility-icon">📶</div>
+            <h3>Free Wi-Fi</h3>
+            <p>Complimentary high speed Wi-Fi available in all rooms and throughout the hotel.</p>
+        </div>
+        <div class="facility-card">
+            <div class="facility-icon">🅿️</div>
+            <h3>Free Parking</h3>
+            <p>Secure and convenient free parking available on-site for all guests.</p>
+        </div>
+        <div class="facility-card">
+            <div class="facility-icon">👕</div>
+            <h3>Laundry Service</h3>
+            <p>Professional dry cleaning and laundry services available on request.</p>
+        </div>
+        <div class="facility-card">
+            <div class="facility-icon">🛎️</div>
+            <h3>24hr Front Desk</h3>
+            <p>Our professional front desk team is available around the clock for all your needs.</p>
+        </div>
+        <div class="facility-card">
+            <div class="facility-icon">🧳</div>
+            <h3>Concierge Service</h3>
+            <p>Our concierge team is on hand to help with reservations, tours and travel arrangements.</p>
+        </div>
+        <div class="facility-card">
+            <div class="facility-icon">🔒</div>
+            <h3>24hr Security</h3>
+            <p>Round the clock security ensuring the safety and peace of mind of all our guests.</p>
+        </div>
+        <div class="facility-card">
+            <div class="facility-icon">🏃</div>
+            <h3>Express Check-in</h3>
+            <p>Enjoy our express check-in and check-out service for a seamless hotel experience.</p>
+        </div>
+        <div class="facility-card">
+            <div class="facility-icon">🧹</div>
+            <h3>Daily Housekeeping</h3>
+            <p>Our housekeeping team ensures your room is spotless and refreshed every day.</p>
+        </div>
+        <div class="facility-card">
+            <div class="facility-icon">🎉</div>
+            <h3>Manager's Reception</h3>
+            <p>Enjoy our complimentary manager's reception — a great way to meet fellow guests.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Gallery Section -->
+<section id="gallery" class="reveal">
+    <div class="section-header">
+        <p class="section-tag">Visual Tour</p>
+        <h2>Photo Gallery</h2>
+        <p>Take a peek inside Hotel Quo Vadis Abuja</p>
+    </div>
+    <div class="gallery-grid">
+        <div class="gallery-item large" onclick="openLightbox(this)">
+            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800" alt="Hotel Exterior">
+            <div class="gallery-overlay"><p>Hotel Exterior</p></div>
+        </div>
+        <div class="gallery-item" onclick="openLightbox(this)">
+            <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600" alt="Single Room">
+            <div class="gallery-overlay"><p>Single Room</p></div>
+        </div>
+        <div class="gallery-item" onclick="openLightbox(this)">
+            <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=600" alt="Deluxe Room">
+            <div class="gallery-overlay"><p>Deluxe Room</p></div>
+        </div>
+        <div class="gallery-item" onclick="openLightbox(this)">
+            <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600" alt="Executive Suite">
+            <div class="gallery-overlay"><p>Executive Suite</p></div>
+        </div>
+        <div class="gallery-item" onclick="openLightbox(this)">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600" alt="Restaurant">
+            <div class="gallery-overlay"><p>Restaurant</p></div>
+        </div>
+        <div class="gallery-item" onclick="openLightbox(this)">
+            <img src="https://images.unsplash.com/photo-1560624052-449f5ddf0c31?w=600" alt="Bar & Lounge">
+            <div class="gallery-overlay"><p>Bar & Lounge</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <span class="lightbox-close" onclick="closeLightbox()">✕</span>
+    <img src="" alt="" id="lightboxImg">
+    <p id="lightboxCaption"></p>
+</div>
+
+<!-- Reviews Section -->
+<section id="reviews" class="reveal">
+    <div class="section-header">
+        <p class="section-tag light">Testimonials</p>
+        <h2>Guest Reviews</h2>
+        <p>What our guests say about their stay at Hotel Quo Vadis</p>
+    </div>
+    <div class="reviews-grid">
+        <div class="review-card">
+            <div class="review-stars">⭐⭐⭐⭐⭐</div>
+            <p class="review-text">"Checked in and was surprised to see this lovely boutique hotel, tucked away in a quiet part of Wuse 2. Lovely room, TV and cable TV worked, clean white sheets, courteous staff and functional bathroom. Will definitely stay again."</p>
+            <div class="review-author">
+                <div class="review-avatar">NC</div>
+                <div>
+                    <h4>Neba Clevert</h4>
+                    <p>Google Review</p>
+                </div>
+            </div>
+        </div>
+        <div class="review-card">
+            <div class="review-stars">⭐⭐⭐⭐⭐</div>
+            <p class="review-text">"This is a great place to be. The staff from reception to the kitchen are friendly. It is a home from home. The rooms are clean and comfortable. The internet is great and the location in Wuse 2 is perfect."</p>
+            <div class="review-author">
+                <div class="review-avatar">DS</div>
+                <div>
+                    <h4>Desmond</h4>
+                    <p>Google Review</p>
+                </div>
+            </div>
+        </div>
+        <div class="review-card">
+            <div class="review-stars">⭐⭐⭐⭐</div>
+            <p class="review-text">"The lounge was used for a birthday party and it was beautiful. The food was delicious and the service was great. One of the nicest places I have been to — they give a real notch to cleanliness."</p>
+            <div class="review-author">
+                <div class="review-avatar">BP</div>
+                <div>
+                    <h4>Bukky Peters</h4>
+                    <p>Google Review</p>
+                </div>
+            </div>
+        </div>
+        <div class="review-card">
+            <div class="review-stars">⭐⭐⭐⭐</div>
+            <p class="review-text">"One of the nicest places I have been to. They give a notch to cleanliness. I was just there briefly for a meeting but was very impressed with the entire environment and staff."</p>
+            <div class="review-author">
+                <div class="review-avatar">AR</div>
+                <div>
+                    <h4>Agianpuye Rose</h4>
+                    <p>Google Review</p>
+                </div>
+            </div>
+        </div>
+        <div class="review-card">
+            <div class="review-stars">⭐⭐⭐⭐⭐</div>
+            <p class="review-text">"I appreciate the manager for setting up this home away from home hotel. I love the service, the nature of the rooms and the location suits perfectly. Very professional and welcoming staff."</p>
+            <div class="review-author">
+                <div class="review-avatar">JN</div>
+                <div>
+                    <h4>Jushua Ndooh</h4>
+                    <p>Google Review</p>
+                </div>
+            </div>
+        </div>
+        <div class="review-card">
+            <div class="review-stars">⭐⭐⭐⭐</div>
+            <p class="review-text">"This is a great option for a mid-priced Abuja hotel. It is very clean and tidy. The service is strong, the hotel is very quiet and the location is convenient — walking distance from shops and cafes."</p>
+            <div class="review-author">
+                <div class="review-avatar">FW</div>
+                <div>
+                    <h4>Fiona Weeks</h4>
+                    <p>Local Guide</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Map Section -->
+<section id="map" class="reveal">
+    <div class="section-header">
+        <p class="section-tag">Location</p>
+        <h2>Find Us in Wuse 2</h2>
+        <p>4 Tarkwa Close, Off Monrovia Street, Wuse 2, Abuja</p>
+    </div>
+    <div class="map-container">
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3940.1!2d7.4897!3d9.0579!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x104e0ba8eca67cf5%3A0x45d28d3dc1d3b9ca!2sHotel%20Quo%20Vadis%20Abuja!5e0!3m2!1sen!2sng!4v1620000000000!5m2!1sen!2sng"
+            width="100%"
+            height="450"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy">
+        </iframe>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="reveal">
+    <div class="section-header">
+        <p class="section-tag">Get In Touch</p>
+        <h2>Contact Us</h2>
+        <p>We would love to hear from you — reach out anytime</p>
+    </div>
+    <div class="contact-container">
+        <div class="contact-info">
+            <h3>Hotel Quo Vadis Abuja</h3>
+            <div class="contact-item">
+                <span>📍</span>
+                <p>4 Tarkwa Close, Off Monrovia Street, Wuse 2, Abuja, FCT, Nigeria</p>
+            </div>
+            <div class="contact-item">
+                <span>📞</span>
+                <p>+234 809 999 7979</p>
+            </div>
+            <div class="contact-item">
+                <span>💬</span>
+                <p>WhatsApp: ~quovadisfrontdesk</p>
+            </div>
+            <div class="contact-item">
+                <span>📸</span>
+                <p>Instagram: @hotelquovadisabuja</p>
+            </div>
+            <div class="contact-item">
+                <span>📘</span>
+                <p>Facebook: Hotel Quo Vadis Abuja</p>
+            </div>
+            <div class="contact-item">
+                <span>🕒</span>
+                <p>Check-in: 2:00 PM | Check-out: 12:00 PM</p>
+            </div>
+            <div class="contact-item">
+                <span>💰</span>
+                <p>Starting from ₦55,000 per night</p>
+            </div>
+        </div>
+        <div class="contact-form">
+            <h3>Send Us a Message</h3>
+            <input type="text" placeholder="Your Full Name">
+            <input type="email" placeholder="Your Email Address">
+            <input type="tel" placeholder="Your Phone Number">
+            <select>
+                <option value="">Select Enquiry Type</option>
+                <option value="booking">Room Booking</option>
+                <option value="event">Event & Function</option>
+                <option value="restaurant">Restaurant Reservation</option>
+                <option value="corporate">Corporate Stay</option>
+                <option value="other">Other</option>
+            </select>
+            <textarea placeholder="Your Message"></textarea>
+            <button class="btn">Send Message</button>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <div class="footer-content">
+        <div class="footer-logo">
+            <h2>Quo Vadis</h2>
+            <p class="footer-tagline">Hotel & Suites</p>
+            <p>A boutique hotel experience in the heart of Wuse 2, Abuja.</p>
+        </div>
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#booking">Booking</a></li>
+                <li><a href="#rooms">Rooms</a></li>
+                <li><a href="#facilities">Facilities</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-contact">
+            <h3>Contact Us</h3>
+            <p>📍 4 Tarkwa Close, Wuse 2, Abuja</p>
+            <p>📞 +234 809 999 7979</p>
+            <p>💬 WhatsApp: ~quovadisfrontdesk</p>
+            <p>💰 From ₦55,000 per night</p>
+        </div>
+        <div class="footer-social">
+            <h3>Follow Us</h3>
+            <p>📘 Hotel Quo Vadis Abuja</p>
+            <p>📸 @hotelquovadisabuja</p>
+            <p>🕒 Check-in: 2:00 PM</p>
+            <p>🕒 Check-out: 12:00 PM</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 Hotel Quo Vadis Abuja. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<!-- WhatsApp Float Button -->
+<a href="https://wa.me/2348099997979" class="whatsapp-btn" target="_blank">
+    💬
+</a>
+
+<script>
+    // Hamburger Menu
+    function toggleMenu() {
+        var navLinks = document.querySelector('.nav-links');
+        navLinks.classList.toggle('open');
+    }
+
+    // Scroll Animations
+    window.addEventListener('scroll', function() {
+        var reveals = document.querySelectorAll('.reveal');
+        reveals.forEach(function(reveal) {
+            var windowHeight = window.innerHeight;
+            var revealTop = reveal.getBoundingClientRect().top;
+            if (revealTop < windowHeight - 100) {
+                reveal.classList.add('active');
+            }
+        });
+    });
+
+    // Animated Counters
+    function animateCounters() {
+        var counters = document.querySelectorAll('.counter');
+        counters.forEach(function(counter) {
+            var target = parseInt(counter.getAttribute('data-target'));
+            var count = 0;
+            var increment = target / 100;
+            var timer = setInterval(function() {
+                count += increment;
+                if (count >= target) {
+                    counter.innerText = target;
+                    clearInterval(timer);
+                } else {
+                    counter.innerText = Math.floor(count);
+                }
+            }, 20);
+        });
+    }
+
+    var aboutSection = document.getElementById('about');
+    var countersAnimated = false;
+    window.addEventListener('scroll', function() {
+        var rect = aboutSection.getBoundingClientRect();
+        if (rect.top < window.innerHeight && !countersAnimated) {
+            animateCounters();
+            countersAnimated = true;
+        }
+    });
+
+    // Booking Calculator
+    function calculateBooking() {
+        var checkin = document.getElementById('checkin').value;
+        var checkout = document.getElementById('checkout').value;
+        var guests = document.getElementById('guests').value;
+        var roomtype = document.getElementById('roomtype').value;
+        var result = document.getElementById('bookingResult');
+
+        if (!checkin || !checkout) {
+            result.innerHTML = '<h3>⚠️ Please select your dates</h3>';
+            return;
+        }
+
+        var checkinDate = new Date(checkin);
+        var checkoutDate = new Date(checkout);
+        var nights = Math.round((checkoutDate - checkinDate) / (1000 * 60 * 60 * 24));
+
+        if (nights <= 0) {
+            result.innerHTML = '<h3>⚠️ Check-out must be after check-in</h3>';
+            return;
+        }
+
+        var prices = {
+            single: 55000,
+            deluxe: 75000,
+            junior: 100000,
+            executive: 150000
+        };
+
+        var roomNames = {
+            single: 'Single Room',
+            deluxe: 'Deluxe Room',
+            junior: 'Junior Suite',
+            executive: 'Executive Suite'
+        };
+
+        var price = prices[roomtype];
+        var total = price * nights;
+
+        result.innerHTML = `
+            <h3>✅ Booking Summary</h3>
+            <p>🏨 Room: <strong>${roomNames[roomtype]}</strong></p>
+            <p>📅 Check In: <strong>${checkinDate.toDateString()}</strong></p>
+            <p>📅 Check Out: <strong>${checkoutDate.toDateString()}</strong></p>
+            <p>🌙 Nights: <strong>${nights}</strong></p>
+            <p>👥 Guests: <strong>${guests}</strong></p>
+            <p>💰 Price per Night: <strong>₦${price.toLocaleString()}</strong></p>
+            <hr>
+            <p class="total">Total: <strong>₦${total.toLocaleString()}</strong></p>
+            <a href="https://wa.me/2348099997979?text=Hello Hotel Quo Vadis, I would like to book a ${roomNames[roomtype]} for ${nights} night(s) from ${checkinDate.toDateString()} to ${checkoutDate.toDateString()}. Total: ₦${total.toLocaleString()}" target="_blank" class="btn">Confirm on WhatsApp</a>
+        `;
+    }
+
+    // Lightbox
+    function openLightbox(element) {
+        var img = element.querySelector('img');
+        var caption = element.querySelector('.gallery-overlay p');
+        document.getElementById('lightboxImg').src = img.src;
+        document.getElementById('lightboxCaption').innerText = caption.innerText;
+        document.getElementById('lightbox').style.display = 'flex';
+    }
+
+    function closeLightbox() {
+        document.getElementById('lightbox').style.display = 'none';
+    }
+</script>
+
+</body>
+</html>
